@@ -1,0 +1,17 @@
+
+
+.item-row{
+    display: 'flex';
+    align-items: 'center';
+    gap: 50px;
+    margin-top: 10px;
+}
+
+.item-row > * {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.item-text{
+    width: 150px;
+}

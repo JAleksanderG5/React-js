@@ -1,0 +1,20 @@
+.itemRow{
+    display: 'flex';
+    align-items: 'center';
+    gap: 50px;
+    margin-top: 10px;
+}
+
+.itemRow > * {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.item-text{
+    background-color: #fafafa;
+    width: 150px;
+}
+
+.red{
+    color: red;
+}
